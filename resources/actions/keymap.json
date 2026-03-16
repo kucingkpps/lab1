@@ -1,0 +1,28 @@
+{
+  "name": "default",
+  "version": "1",
+  "keymap":
+    {
+      "Create New Workspace": ["ctrl pressed N"],
+      "Feed Rewind Play Pause": ["pressed SPACE"],
+      "Feed Rewind Speed Down": ["pressed COMMA"],
+      "Feed Rewind Speed Up": ["pressed PERIOD"],
+      "Font Size Decrease": ["pressed SUBTRACT", "pressed MINUS"],
+      "Font Size Increase": ["pressed ADD", "pressed EQUALS"],
+      "Heatmap Color Scheme Next": ["pressed H"],
+      "Instrument Close": ["ctrl pressed W"],
+      "Instrument New": ["ctrl pressed T"],
+      "Instrument Next": ["ctrl pressed TAB"],
+      "Instrument Previous": ["shift ctrl pressed TAB"],
+      "Open Feed File": ["ctrl pressed F"],
+      "Open Workspace": ["ctrl pressed O"],
+      "Save Workspace As": ["shift ctrl pressed S"],
+      "Take A Screenshot": ["ctrl pressed S"],
+      "Drag in None Mode": ["pressed D"],
+      "Toggle Drag Mode": ["pressed M"],
+      "Zoom History Redo": ["ctrl pressed Y"],
+      "Zoom History Undo": ["ctrl pressed Z"],
+      "Zoom In Heatmap": ["ctrl pressed ADD", "ctrl pressed EQUALS"],
+      "Zoom Out Heatmap": ["ctrl pressed SUBTRACT", "ctrl pressed MINUS"]
+    }
+}

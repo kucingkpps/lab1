@@ -1,0 +1,60 @@
+animated-transitions.txt AnimatedTransitions
+apache-license-1.1.txt Apache Commons BCEL
+apache-license-2.0.txt Apache Commons Codec
+apache-license-2.0.txt Apache Commons Collections
+apache-license-2.0.txt Apache Commons Lang
+apache-license-2.0.txt Apache Commons Logging
+apache-license-2.0.txt Apache Commons Math
+apache-license-2.0.txt Apache Commons Net
+apache-license-2.0.txt Apache HttpClient
+apache-license-2.0.txt Apache HttpCore
+apache-license-2.0.txt Apache HttpClient Mime
+apache-license-2.0.txt Apache log4j
+
+eclipse-public-license-v1.0.html JUnit 4
+apache-license-2.0.txt AssertJ
+apache-license-2.0.txt FEST Reflection
+apache-license-2.0.txt FEST Swing
+apache-license-2.0.txt FEST Swing Junit
+apache-license-2.0.txt FEST UTIL
+
+apache-license-2.0.txt FST
+
+apache-license-2.0.txt GSON
+
+bsd-license-hamcrest.txt Hamcrest
+
+mozzila-public-license-2.0.txt DxFeed API
+
+apache-license-2.0.txt Jcommander
+
+apache-license-2.0.txt jetty
+
+apache-license-2.0.txt Java Native Access
+
+mit-jni4net.txt Jni4Net
+
+apache-license-2.0.txt Joda time
+
+apache-license-2.0.txt KDG Commons
+
+eclipse-public-license-v1.0.html Logback
+
+LGPL-3.0.html MaryTTS
+LGPL-3.0.html voice-cmu-bdl-hsmm-5.2
+
+mit-mbassador.txt MBassador
+
+mit-mockito.txt Mockito
+
+eclipse-public-license-v1.0.html OSHI
+
+apache-license-2.0.txt Practical XML
+
+mit-slf4j.txt SLF4J
+
+apache-license-2.0.txt SQLite JDBC
+
+apache-license-2.0.txt Type Tools
+
+apache-license-2.0.txt Univocity Parsers

@@ -1,0 +1,10 @@
+# Editing this file might disable some safety features or cause bookmap to misbehave! Do at your own risk.
+# Recommended way to load strategies is via GUI.
+attach velox.api.layer1.layers.Layer1ApiCvdIndicator <local>
+attach velox.api.layer1.layers.Layer1ApiIcebergDisplayer <local>
+attach velox.api.layer1.layers.Layer1ApiLargeTradesAlerter <local>
+attach velox.api.layer1.layers.tradinghelper.Layer1ApiHelperChaseStrategy <local>
+attach velox.api.layer1.layers.tradinghelper.Layer1ApiHelperEscapeStrategy <local>
+attach velox.api.layer1.layers.tradinghelper.Layer1ApiHelperExecuteStrategy <local>
+attach velox.api.layer1.layers.absorption.Layer1ApiAbsorptionIndicator <local>
+attach velox.api.layer1.layers.theoreticalaverage.Layer1ApiTheoreticalAveragePrice <local>

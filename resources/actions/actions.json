@@ -1,0 +1,540 @@
+[
+  {
+    "id": "Create New Workspace",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Open Workspace",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Save Workspace",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Save Workspace As",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Open Feed File",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Import Orders File",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Export Feed",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Export Orders",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "List Cross Trading Instruments",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Alerts",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Show Log File",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Open User Folder",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Refresh Bookmap Now",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Refresh Bookmap Schedule",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Refresh And Clear Data Library",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Exit",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Connectivity Configuration",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Account Info",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Color Settings",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Configuration",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Manage Plugins",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Configure Add-ons",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Orders Related Dialogs Configuration",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Reset Strategy Trading Permissions",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Reset All Chart Settings",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Chart Refresh Rate",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Memory Allocation And GC",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Automatic Aggregation",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Data Structure Parameters",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Data Compression",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Symbols",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Bookmap Portal",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Bookmap Marketplace",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Chatroom Discord",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "User Guide",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Getting Started Guide",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Learning Center",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Check For Updates",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Release Notes",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Deactivate",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Third Party Libraries",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "About",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Report A Problem",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Provide Feedback",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Keyboard Shortcuts",
+    "className": "velox.actions.model.MenuItemAction",
+    "groups": ["Main Menu"]
+  },
+  {
+    "id": "Instrument New",
+    "className": "velox.actions.model.InstrumentNewAction",
+    "groups": ["Instruments Common"]
+  },
+  {
+    "id": "Instrument Close",
+    "className": "velox.actions.model.InstrumentCloseAction",
+    "groups": ["Instruments Common"]
+  },
+  {
+    "id": "Instrument Next",
+    "className": "velox.actions.model.InstrumentNextAction",
+    "groups": ["Instruments Common"]
+  },
+  {
+    "id": "Instrument Previous",
+    "className": "velox.actions.model.InstrumentPreviousAction",
+    "groups": ["Instruments Common"]
+  },
+  {
+    "id": "Toggle Tcp Pin",
+    "className": "velox.actions.model.ToggleTcpPinAction",
+    "groups": ["Instruments Common"]
+  },
+  {
+    "id": "Toggle Bottom Chart",
+    "className": "velox.actions.model.ToggleBottomChartAction",
+    "groups": ["Instruments Common"]
+  },
+  {
+    "id": "Zoom History Redo",
+    "className": "velox.actions.model.ZoomHistoryRedoAction",
+    "groups": ["Instruments Common"]
+  },
+  {
+    "id": "Zoom History Undo",
+    "className": "velox.actions.model.ZoomHistoryUndoAction",
+    "groups": ["Instruments Common"]
+  },
+  {
+    "id": "Font Size Increase",
+    "className": "velox.actions.model.FontSizeIncreaseAction",
+    "groups": ["Instruments Common"]
+  },
+  {
+    "id": "Font Size Decrease",
+    "className": "velox.actions.model.FontSizeDecreaseAction",
+    "groups": ["Instruments Common"]
+  },
+  {
+    "id": "Zoom In Heatmap",
+    "className": "velox.actions.model.ZoomInHeatmapAction",
+    "groups": ["Instruments Common"]
+  },
+  {
+    "id": "Zoom Out Heatmap",
+    "className": "velox.actions.model.ZoomOutHeatmapAction",
+    "groups": ["Instruments Common"]
+  },
+  {
+    "id": "Recenter Now",
+    "className": "velox.actions.model.HeatmapRecenteringAction",
+    "groups": ["Instruments Common", "Recenter Settings"]
+  },
+  {
+    "id": "Recenter Auto/BBO Mode",
+    "className": "velox.actions.model.HeatmapRecenteringAction",
+    "groups": ["Instruments Common", "Recenter Settings"]
+  },
+  {
+    "id": "Recenter Auto/Trades Mode",
+    "className": "velox.actions.model.HeatmapRecenteringAction",
+    "groups": ["Instruments Common", "Recenter Settings"]
+  },
+  {
+    "id": "Recenter None Mode",
+    "className": "velox.actions.model.HeatmapRecenteringAction",
+    "groups": ["Instruments Common", "Recenter Settings"]
+  },
+  {
+    "id": "Recenter Last Price Mode",
+    "className": "velox.actions.model.HeatmapRecenteringAction",
+    "groups": ["Instruments Common", "Recenter Settings"]
+  },
+  {
+    "id": "Toggle Recenter In Drag Mode",
+    "className": "velox.actions.model.HeatmapRecenteringAction",
+    "groups": ["Instruments Common", "Recenter Settings"]
+  },
+  {
+    "id": "Reset Order Size",
+    "className": "velox.actions.model.ResetOrderSizeAction",
+    "groups": ["Instruments Trading"],
+    "category": "TRADING"
+  },
+  {
+    "id": "Cancel Bids",
+    "className": "velox.actions.model.CancelBidsAction",
+    "groups": ["Instruments Trading"],
+    "category": "TRADING"
+  },
+  {
+    "id": "Cancel Asks",
+    "className": "velox.actions.model.CancelAsksAction",
+    "groups": ["Instruments Trading"],
+    "category": "TRADING"
+  },
+  {
+    "id": "Cancel All Orders",
+    "className": "velox.actions.model.CancelAllOrdersAction",
+    "groups": ["Instruments Trading"],
+    "category": "TRADING"
+  },
+  {
+    "id": "Buy Mkt",
+    "className": "velox.actions.model.BuyMktAction",
+    "groups": ["Instruments Trading"],
+    "category": "TRADING"
+  },
+  {
+    "id": "Sell Mkt",
+    "className": "velox.actions.model.SellMktAction",
+    "groups": ["Instruments Trading"],
+    "category": "TRADING"
+  },
+  {
+    "id": "Buy Limit At Ask Price",
+    "className": "velox.actions.model.BuyLimitAtAskPriceAction",
+    "groups": ["Instruments Trading"],
+    "category": "TRADING"
+  },
+  {
+    "id": "Sell Limit At Ask Price",
+    "className": "velox.actions.model.SellLimitAtAskPriceAction",
+    "groups": ["Instruments Trading"],
+    "category": "TRADING"
+  },
+  {
+    "id": "Buy Limit At Bid Price",
+    "className": "velox.actions.model.BuyLimitAtBidPriceAction",
+    "groups": ["Instruments Trading"],
+    "category": "TRADING"
+  },
+  {
+    "id": "Sell Limit At Bid Price",
+    "className": "velox.actions.model.SellLimitAtBidPriceAction",
+    "groups": ["Instruments Trading"],
+    "category": "TRADING"
+  },
+  {
+    "id": "Reverse Position",
+    "className": "velox.actions.model.ReversePositionAction",
+    "groups": ["Instruments Trading"],
+    "category": "TRADING"
+  },
+  {
+    "id": "Flatten Position",
+    "className": "velox.actions.model.FlattenPositionAction",
+    "groups": ["Instruments Trading"],
+    "category": "TRADING"
+  },
+  {
+    "id": "Toggle Tcp",
+    "className": "velox.actions.model.ToggleTcpAction",
+    "groups": ["Toolbar"]
+  },
+  {
+    "id": "Drag in None Mode",
+    "className": "velox.actions.model.DragInNoneModeAction",
+    "groups": ["Toolbar"]
+  },
+  {
+    "id": "Toggle Zoom By Drag",
+    "className": "velox.actions.model.ToggleZoomByDragAction",
+    "groups": ["Toolbar"]
+  },
+  {
+    "id": "Take a Screenshot and Share via Twitter",
+    "className": "velox.actions.model.social.SocialSharingTwitter",
+    "groups": ["Toolbar", "Sharing Tool"]
+  },
+  {
+    "id": "Take a Screenshot and Share via Facebook",
+    "className": "velox.actions.model.social.SocialSharingFacebook",
+    "groups": ["Toolbar", "Sharing Tool"]
+  },
+  {
+    "id": "Take a Screenshot and Copy Link",
+    "className": "velox.actions.model.social.SocialSharingClipboard",
+    "groups": ["Toolbar", "Sharing Tool"]
+  },
+  {
+    "id": "Take A Screenshot",
+    "name": "Take a Screenshot and Save Chart Image",
+    "className": "velox.actions.model.social.SocialSharingLocal",
+    "groups": ["Toolbar", "Sharing Tool"]
+  },
+  {
+    "id": "Studies Configuration",
+    "className": "velox.actions.model.StudiesConfigurationAction",
+    "groups": ["Toolbar"]
+  },
+  {
+    "id": "Toggle Sync Charts",
+    "className": "velox.actions.model.ToggleSyncChartsAction",
+    "groups": ["Toolbar"]
+  },
+  {
+    "id": "Toggle Show Data Tooltip",
+    "className": "velox.actions.model.ToggleShowDataTooltipAction",
+    "groups": ["Toolbar"]
+  },
+  {
+    "id": "Toggle Crosshair",
+    "className": "velox.actions.model.ToggleCrosshairAction",
+    "groups": ["Toolbar"]
+  },
+  {
+    "id": "Toggle Drag Mode",
+    "className": "velox.actions.model.ToggleDragModeAction",
+    "groups": ["Toolbar"]
+  },
+  {
+    "id": "Apply Current Color Scheme Globally",
+    "className": "velox.actions.model.ApplyColorSchemeGlobally",
+    "groups": ["Toolbar"]
+  },
+  {
+    "id": "Heatmap Color Scheme Next",
+    "className": "velox.actions.model.HeatmapColorSchemeNextAction",
+    "groups": ["Toolbar"]
+  },
+  {
+    "id": "None",
+    "className": "velox.actions.model.DrawingToolsAction",
+    "groups": ["Toolbar", "Drawing Tools"]
+  },
+  {
+    "id": "Edit Drawings",
+    "className": "velox.actions.model.DrawingToolsAction",
+    "groups": ["Toolbar", "Drawing Tools"]
+  },
+  {
+    "id": "Line",
+    "className": "velox.actions.model.DrawingToolsAction",
+    "groups": ["Toolbar", "Drawing Tools"]
+  },
+  {
+    "id": "Ray",
+    "className": "velox.actions.model.DrawingToolsAction",
+    "groups": ["Toolbar", "Drawing Tools"]
+  },
+  {
+    "id": "Vertical Line",
+    "className": "velox.actions.model.DrawingToolsAction",
+    "groups": ["Toolbar", "Drawing Tools"]
+  },
+  {
+    "id": "Horizontal Line",
+    "className": "velox.actions.model.DrawingToolsAction",
+    "groups": ["Toolbar", "Drawing Tools"]
+  },
+  {
+    "id": "Rectangle",
+    "className": "velox.actions.model.DrawingToolsAction",
+    "groups": ["Toolbar", "Drawing Tools"]
+  },
+  {
+    "id": "Ellipse",
+    "className": "velox.actions.model.DrawingToolsAction",
+    "groups": ["Toolbar", "Drawing Tools"]
+  },
+  {
+    "id": "Text",
+    "className": "velox.actions.model.DrawingToolsAction",
+    "groups": ["Toolbar", "Drawing Tools"]
+  },
+  {
+    "id": "Change Drawing Style",
+    "className": "velox.actions.model.DrawingToolsAction",
+    "groups": ["Toolbar", "Drawing Tools"]
+  },
+  {
+    "id": "Show/Hide All Drawings",
+    "className": "velox.actions.model.DrawingToolsAction",
+    "groups": ["Toolbar", "Drawing Tools"]
+  },
+  {
+    "id": "Clear Drawings",
+    "className": "velox.actions.model.DrawingToolsAction",
+    "groups": ["Toolbar", "Drawing Tools"]
+  },
+  {
+    "id": "Toggle Single Figure Mode",
+    "className": "velox.actions.model.DrawingToolsAction",
+    "groups": ["Toolbar", "Drawing Tools"]
+  },
+  {
+    "id": "Feed Rewind Speed Up",
+    "className": "velox.actions.model.FeedRewindSpeedUpAction",
+    "groups": ["Rewind Control Panel"]
+  },
+  {
+    "id": "Feed Rewind Speed Down",
+    "className": "velox.actions.model.FeedRewindSpeedDownAction",
+    "groups": ["Rewind Control Panel"]
+  },
+  {
+    "id": "Feed Rewind Play Pause",
+    "className": "velox.actions.model.FeedRewindPlayPauseAction",
+    "groups": ["Rewind Control Panel"]
+  }
+]
